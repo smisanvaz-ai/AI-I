@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бриз — день под парусом</title>
+  <style>
+    * { box-sizing: border-box }
+    html { background: #fff7e6; color: #102e57; font: 17px/1.5 Arial, sans-serif }
+    body, h1, h2, p, ol { margin: 0 }
+    section:first-child { display: grid; grid-template-columns: 44% 56% }
+    article { padding: 3vw 5vw 5vw; align-self: center }
+    strong { display: flex; align-items: center; gap: 12px; font: bold italic 34px Georgia, serif }
+    svg { color: #ed6026 }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; letter-spacing: -.055em }
+    h1 { font-size: 8vw; line-height: .94; margin: 5vw 0 2vw }
+    em { color: #164b98 }
+    article p { max-width: 34ch; font-size: clamp(17px,1.35vw,24px) }
+    a { display: inline-flex; gap: 30px; align-items: center; padding: 13px 24px; border-radius: 40px; background: #143f83; color: white; text-decoration: none; margin-top: 32px }
+    a:hover, a:focus-visible { background: #092951 }
+    span { font-size: 22px }
+    img { width: 100%; height: 100%; min-height: 0; object-fit: cover }
+    #route { padding: 4vw 5vw 6vw; background: #103c7d; color: #fff7e6 }
+    h2 { font-size: clamp(44px,5vw,110px); line-height: 1.1 }
+    ol { display: grid; grid-template-columns: repeat(3,1fr); list-style: none; padding: 0; margin-top: 44px }
+    li { border-top: 1px solid #ffffff70; padding: 24px 3vw 0 0; position: relative }
+    li::before { content: ""; position: absolute; top: -7px; left: 0; background: #ff883e; border-radius: 50%; width: 13px; height: 13px }
+    time { font-weight: bold; letter-spacing: .1em; color: #ffb078 }
+    h3 { font: normal 30px Georgia, serif; margin: 10px 0 }
+    li p { color: #e0ebff; max-width: 34ch }
+    @media (max-width: 760px) {
+      section:first-child, ol { display: block }
+      article, #route { padding: 32px 7vw 44px }
+      h1 { font-size: 17vw; margin: 44px 0 24px }
+      img { display: block; height: auto }
+      li { margin-top: 36px }
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth } }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <article>
+        <strong>
+          <svg width="48" height="32" viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+            <path d="M12 16a12 12 0 0 1 24 0M1 19q6-5 12 0t12 0t12 0t10 0M1 27q6-5 12 0t12 0t12 0t10 0"/>
+          </svg>
+          Бриз
+        </strong>
+        <h1>День под<br><em>парусом</em></h1>
+        <p>Пройдём вдоль сосновых скал, искупаемся в тихой бухте и встретим закат на палубе.</p>
+        <a href="#route">Смотреть маршрут <span aria-hidden="true">↓</span></a>
+      </article>
+      <img src="assets/sail.png" width="1536" height="1024" alt="Белый парусник у скалистого берега с соснами и белыми домиками">
+    </section>
+    <section id="route">
+      <h2>Маршрут дня</h2>
+      <ol>
+        <li><time>10:00</time><h3>Старая гавань</h3><p>Встречаемся у маяка, знакомимся с капитаном и поднимаем паруса.</p></li>
+        <li><time>13:00</time><h3>Сосновая бухта</h3><p>Бросаем якорь у белых скал. После купания обедаем в тени тента.</p></li>
+        <li><time>19:00</time><h3>Западный мыс</h3><p>Огибаем мыс на закате и возвращаемся в гавань к первым огням набережной.</p></li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
+
